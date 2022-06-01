@@ -23,7 +23,7 @@ Ryall et al. (1999) describe the harvest strategy as follows (Sec. 1.4):
 
 
 
-[[https://user-images.githubusercontent.com/30556192/171447726-7cee5f61-8aa7-4772-abf1-fa2f6842aed6.PNG|width=600px]]
+[[https://user-images.githubusercontent.com/30556192/171447726-7cee5f61-8aa7-4772-abf1-fa2f6842aed6.PNG|width=450px]]
 
 
 
