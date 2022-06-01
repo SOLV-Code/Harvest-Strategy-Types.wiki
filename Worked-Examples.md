@@ -22,8 +22,14 @@ Ryall et al. (1999) describe the harvest strategy as follows (Sec. 1.4):
 * *" The Clockwork has been reviewed periodically and a number of changes adopted. The changes were adopted for a variety of reasons, such as increasing enhancement levels or as a means to increase the probability of achieving the wild escapement goal at lower run sizes."*
 
 
-
 [[https://user-images.githubusercontent.com/30556192/171447726-7cee5f61-8aa7-4772-abf1-fa2f6842aed6.PNG|width=450px]]
+
+
+### HCR Reproduced with the App
+
+
+[[https://user-images.githubusercontent.com/30556192/171449342-08d2e830-2467-4ab1-a7d4-e1df79f984e7.PNG|width=450px]]
+
 
 
 
