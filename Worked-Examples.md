@@ -28,7 +28,7 @@ Ryall et al. (1999) describe the harvest strategy as follows (Sec. 1.4):
 ### HCR Reproduced with the App
 
 
-[[https://user-images.githubusercontent.com/30556192/171449342-08d2e830-2467-4ab1-a7d4-e1df79f984e7.PNG|width=450px]]
+[[https://user-images.githubusercontent.com/30556192/171449342-08d2e830-2467-4ab1-a7d4-e1df79f984e7.PNG|width=500px]]
 
 
 
