@@ -1,3 +1,10 @@
+## Management Strategy Evaluation
+
+
+* Punt, A.E., D.S. Butterworth, C.L. de Moor, J.A.A. De Oliveira, M. Haddon. 2014. Management strategy evaluation: best practices. Fish and Fisheries 17(2):303-334.
+
+*  Bunnefeld, N., E. Hoshino E, and E.J. Milner-Gulland. 2011. Management strategy evaluation: a powerful tool for conservation? (Opinion), Trends in Ecology and Evolution 26(9):441-447. Available online at https://dspace.stir.ac.uk/bitstream/1893/12568/1/Bunnefeld_TREE_2011.pdf
+
 ## Biological Benchmarks vs. How To Use Them
 
 * Holt, C. and J. Irvine (2013) Distinguishing benchmarks of biological status from management reference points: A case study on Pacific salmon in Canada. Environmental Conservation 40 (4): 345–355. Available online at https://salmonwatersheds.ca/libraryfiles/lib_446.pdf
