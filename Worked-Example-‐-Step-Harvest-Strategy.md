@@ -1,11 +1,6 @@
 **Using the app to plot and explore harvest strategies from different fisheries**
 
-
-
-
-# Step Harvest Strategy
-
-## Fraser River Chum Salmon "Clockwork"
+## Case Study: Fraser River Chum Salmon "Clockwork"
 
 ### Publications
 
