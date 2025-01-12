@@ -13,15 +13,6 @@
 * Holt, C. and J. Irvine (2013) Distinguishing benchmarks of biological status from management reference points: A case study on Pacific salmon in Canada. Environmental Conservation 40 (4): 345–355. Available online at https://salmonwatersheds.ca/libraryfiles/lib_446.pdf
 
 
-
-
-## Comparing Harvest Strategy Types
-
-
-Text
-
-
-
 ## Harvest Strategy Types used in different salmon fisheries
 
 
