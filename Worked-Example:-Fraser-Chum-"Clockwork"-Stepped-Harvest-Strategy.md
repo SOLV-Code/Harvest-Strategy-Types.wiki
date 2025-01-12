@@ -1,14 +1,10 @@
-**Using the app to plot and explore harvest strategies from different fisheries**
-
-## Case Study: Fraser River Chum Salmon "Clockwork"
-
-### Publications
+## Publications
 
 * Hilborn, R., and Luedke, W.H. 1987. Rationalizing the irrational: a case study in user group
 participation in Pacific salmon management. Can. J. Fish. Aquat. Sci. 44: 1796-1805
 * [Paul Ryall, Clyde Murray, Vic Palermo, Don Bailey and Din Chen. Status of Clockwork Chum Salmon Stock and Review of the Clockwork Management Strategy. Canadian Stock Assessment Secretariat Research Document 99/169](https://publications.gc.ca/collections/collection_2015/mpo-dfo/Fs70-1-1999-169-eng.pdf)
 
-### HCR Description
+## HCR Description
 
 Ryall et al. (1999) describe the harvest strategy as follows (Sec. 1.4): 
 
@@ -20,7 +16,7 @@ Ryall et al. (1999) describe the harvest strategy as follows (Sec. 1.4):
 [[https://user-images.githubusercontent.com/30556192/171447726-7cee5f61-8aa7-4772-abf1-fa2f6842aed6.PNG|width=450px]]
 
 
-### HCR Reproduced with the App
+## HCR Reproduced with the App
 
 **NOTE**: The chum clockwork has 4 steps, but the app currently only has 3. The reproduced HCR plots from the app are therefore cut off at 5 Mill stock size.
 
