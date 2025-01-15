@@ -20,13 +20,13 @@ Ryall et al. (1999) describe the harvest strategy as follows (Sec. 1.4):
 
 **NOTE**: The chum clockwork has 4 steps, but the app currently only has 3. The reproduced HCR plots from the app are therefore cut off at 5 Mill stock size.
 
-[[https://user-images.githubusercontent.com/30556192/171449342-08d2e830-2467-4ab1-a7d4-e1df79f984e7.PNG|width=500px]]
+[[https://user-images.githubusercontent.com/30556192/171449342-08d2e830-2467-4ab1-a7d4-e1df79f984e7.PNG|width=600px]]
 
 
-[[https://user-images.githubusercontent.com/30556192/171449869-b184bde9-48aa-45d4-a7e9-a3702031a4df.PNG|width=500px]]
+[[https://user-images.githubusercontent.com/30556192/171449869-b184bde9-48aa-45d4-a7e9-a3702031a4df.PNG|width=600px]]
 
 
-[[https://user-images.githubusercontent.com/30556192/171449856-e51542ec-74ff-48ca-b2eb-04f96e46175e.PNG|width=500px]]
+[[https://user-images.githubusercontent.com/30556192/171449856-e51542ec-74ff-48ca-b2eb-04f96e46175e.PNG|width=600px]]
 
 
 
