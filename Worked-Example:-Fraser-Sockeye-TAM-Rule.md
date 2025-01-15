@@ -29,6 +29,10 @@ Specific values for the 2024 escapement plan were:
 
 ## HCR Reproduced with the App
 
+**Summer Run without Miscellaneous Stocks - 2024 Pre-season Forecast**
 
+![Rate](https://github.com/user-attachments/assets/4eb9ccc7-d5b2-46fd-a48f-728f785151ed)
 
+![Spawners](https://github.com/user-attachments/assets/ada4bedc-1f58-4f16-a140-7d19dcbd774f)
 
+![Catch](https://github.com/user-attachments/assets/8887c959-fdb7-4ab6-9b63-c102fac09f74)
