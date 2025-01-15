@@ -29,6 +29,8 @@ Specific values for the 2024 escapement plan were:
 
 ## HCR Reproduced with the App
 
+**In the terminology of the app, these HCR are "Field Hockey Stick with ER Floor"**
+
 **Summer Run without Miscellaneous Stocks - 2024 Pre-season Forecast**
 
 ![Rate](https://github.com/user-attachments/assets/4eb9ccc7-d5b2-46fd-a48f-728f785151ed)
