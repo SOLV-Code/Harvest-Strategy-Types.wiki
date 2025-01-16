@@ -18,5 +18,18 @@ The allowable Canadian commercial exploitation rate on the Skeena Sockeye aggreg
 
 ## HCR Reproduced with the App
 
+**In the terminology of this app, the Skeena Sockeye Cdn Marine Commercial Fishery is a "sloped ER harvest rule"**
 
-Text
+
+
+
+![Screen Shot 01-16-25 at 12 38 PM](https://github.com/user-attachments/assets/f286b9c1-e79f-4d95-9cf7-0b167c4741d7)
+
+
+
+![Screen Shot 01-16-25 at 12 39 PM](https://github.com/user-attachments/assets/8657255d-7861-4d56-b8bc-f426839df83e)
+
+
+![Screen Shot 01-16-25 at 12 39 PM 001](https://github.com/user-attachments/assets/a87c6cb8-dd14-4537-bf0b-4a52dad8e61a)
+
+
