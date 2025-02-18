@@ -4,7 +4,7 @@ Text
 
 ## HCR Description
 
-Extracted from pages 336 to 338 of the [2024 Northern [BC Salmon Integrated Fisheries Management Plan](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41248077.pdf).
+Extracted from pages 336 to 338 of the [2024 Northern BC Salmon Integrated Fisheries Management Plan](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41248077.pdf).
 
 * The current Skeena Sockeye aggregate escapement target is 900,000 and combined First Nations food, social and ceremonial fishery requirements are in the range of 150,000 annually.
 
