@@ -42,9 +42,6 @@ Table 13-40 of the [2024/2025 South Coast Salmon Integrated Fisheries Management
 
 ![Screen Shot 02-18-25 at 11 05 AM 003](https://github.com/user-attachments/assets/e1c2e8c7-1881-41b0-a21d-2a69e9a06065)
 
-## The "Bump"
-
-
 
 ## Comparison at different pre-season forecasts
 
@@ -76,4 +73,16 @@ From Table 1A of [DFO (2015)](https://waves-vagues.dfo-mpo.gc.ca/library-bibliot
 * p75 = 20.45M
 
 ![Screen Shot 02-18-25 at 11 29 AM](https://github.com/user-attachments/assets/66118a03-dd5b-4389-adba-b32d0ba05e84)
+
+## The "Bump"
+
+HCR with a strict 'ice hockey stick' shape, which has a linear increase in target ER between the lower and upper reference points, create a "bump" in target spawner abundance over that range. The bump is more pronounced if (1) the reference points are closer together, and (2) the ER cap is higher
+The plots below zoom in on the lower end of the run size range and compare the potential alternative rule from above to an extreme example with an increased lower reference point and increased ER cap.
+
+
+
+![Screen Shot 02-18-25 at 11 38 AM](https://github.com/user-attachments/assets/d2d39e26-a879-466e-ae9c-f58fbdefb5b8)
+
+
+![Screen Shot 02-18-25 at 11 39 AM](https://github.com/user-attachments/assets/c9c88573-2773-414e-b4be-bda1611efa8a)
 
