@@ -1,6 +1,6 @@
 ## Publications
 
-Text
+* [2024 Northern BC Salmon Integrated Fisheries Management Plan](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41248077.pdf).
 
 ## HCR Description
 
