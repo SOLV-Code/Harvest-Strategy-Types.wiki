@@ -26,14 +26,21 @@ Table 13-40 of the [2024/2025 South Coast Salmon Integrated Fisheries Management
 
 ## HCR Recreated with the App
 
+**In the terminology of the app, the current HCR is a "field hockey stick with declining floor". The potential alternative HCR is a "ice-hockey stick".**
+
+**Comparison plots using the 2023 pre-season forecast**
 
 
+![Screen Shot 02-18-25 at 11 05 AM](https://github.com/user-attachments/assets/21ec608b-9b65-49fd-b8af-f963d5c8e91a)
 
 
+![Screen Shot 02-18-25 at 11 05 AM 001](https://github.com/user-attachments/assets/f38e6a89-5500-4588-9723-dc38e8d090ec)
 
 
+![Screen Shot 02-18-25 at 11 05 AM 002](https://github.com/user-attachments/assets/3403bc32-b34e-4ec1-a74a-ca9232be2693)
 
 
+![Screen Shot 02-18-25 at 11 05 AM 003](https://github.com/user-attachments/assets/e1c2e8c7-1881-41b0-a21d-2a69e9a06065)
 
 
 ## Comparison at different pre-season forecasts
