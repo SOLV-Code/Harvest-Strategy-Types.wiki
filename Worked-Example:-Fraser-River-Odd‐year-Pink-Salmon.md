@@ -42,5 +42,29 @@ Table 13-40 of the [2024/2025 South Coast Salmon Integrated Fisheries Management
 
 ![Screen Shot 02-18-25 at 11 05 AM 003](https://github.com/user-attachments/assets/e1c2e8c7-1881-41b0-a21d-2a69e9a06065)
 
+## The "Bump"
+
+
 
 ## Comparison at different pre-season forecasts
+
+### 2021 Pre-season Forecast
+
+From Table 1A of [DFO (2021)](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41006057.pdf):
+* p25 = 2.23M
+* p50 = 3.01M
+* p75 = 4.05M
+
+![Screen Shot 02-18-25 at 11 17 AM](https://github.com/user-attachments/assets/1dcfcbb7-5993-4a19-a5c2-4c37ce4c4416)
+
+
+### 2017 Pre-season Forecast
+
+From Table 1A of [DFO (2017)](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/40624808.pdf):
+* p25 = 6.18M
+* p50 = 8.69M
+* p75 = 12.36M
+
+
+
+![Screen Shot 02-18-25 at 11 23 AM](https://github.com/user-attachments/assets/92e1fe80-2a73-411c-ad21-8f6c0e1dbcb6)
