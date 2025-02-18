@@ -25,3 +25,15 @@ Table 13-40 of the [2024/2025 South Coast Salmon Integrated Fisheries Management
 ![Screen Shot 02-18-25 at 10 23 AM](https://github.com/user-attachments/assets/ccdc3933-0ef4-477b-b99c-916f03164de2)
 
 ## HCR Recreated with the App
+
+
+
+
+
+
+
+
+
+
+
+## Comparison at different pre-season forecasts
