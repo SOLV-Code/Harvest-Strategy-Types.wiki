@@ -13,7 +13,13 @@ Table 13-40 of the [2024/2025 South Coast Salmon Integrated Fisheries Management
 
 ![Screen Shot 02-18-25 at 10 22 AM](https://github.com/user-attachments/assets/e2b05d71-540f-43c9-b3df-ea99bbc701b4)
 
-[Glaser et al. (2025)](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2024/2024_063-eng.pdf) include a plot of the current harvest rule compared to a potential alternative harvest rule.
+[Glaser et al. (2025)](https://www.dfo-mpo.gc.ca/csas-sccs/Publications/ResDocs-DocRech/2024/2024_063-eng.pdf) include a plot of the current harvest rule compared to a potential alternative harvest rule. The potential alternative HCR is specified as:
+* No targeted harvest below a lower reference point, set at the median posterior estimate of Sgen, the spawner abundance that allows for rebuilding to Smsy in 1 generation in the absence of fishing. **Sgen = 1.72M**
+* Cap on target exploitation rate set at median posterior estimate of Umsy, the equilibrium exploitation rate that maximizes sustainable yield (i.e. when spawner abundance is at Smsy). **Umsy = 56%**
+* ER cap is reached at an upper reference point set at 80% of the median posterior estimate of Smsy. **80% Smsy = 4.6M**
+
+
+
 
 
 ![Screen Shot 02-18-25 at 10 23 AM](https://github.com/user-attachments/assets/ccdc3933-0ef4-477b-b99c-916f03164de2)
