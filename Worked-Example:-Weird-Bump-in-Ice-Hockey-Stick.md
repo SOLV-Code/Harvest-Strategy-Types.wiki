@@ -21,7 +21,7 @@ For example, the harvest rule could be specified as :
 - Target ER is at Umsy above  an upper fisheries reference point set at 80% Smsy
 - Target ER increases linearly between the lower and upper fisheries reference points.
 
-A recent [Fraser Pink analysis](https://github.com/SOLV-Code/Harvest-Strategy-Types/wiki/Worked-Example:-Fraser-River-Odd%E2%80%90year-Pink-Salmon)) explores this version of a HCR.
+A recent [Fraser Pink analysis](https://github.com/SOLV-Code/Harvest-Strategy-Types/wiki/Worked-Example:-Fraser-River-Odd%E2%80%90year-Pink-Salmon) explores this version of a HCR.
 
 For a given capacity assumption (Ricker *b*), the three benchmarks are a function of the productivity assumption (Ricker *a*), but they respond differently to changes in the productivity parameter, and the resulting shape of the HCR 
 
