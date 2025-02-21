@@ -7,3 +7,4 @@ Welcome to the wiki pages for the *Harvest Strategy Types* shiny app!
 * [Worked Example: Fraser River Odd-year Pinks](https://github.com/SOLV-Code/Harvest-Strategy-Types/wiki/Worked-Example:-Fraser-River-Odd%E2%80%90year-Pink-Salmon)
 * [Worked Example: Fraser Sockeye TAM Rules](https://github.com/SOLV-Code/Harvest-Strategy-Types/wiki/Worked-Example:-Fraser-Sockeye-TAM-Rule)
 * [Worked Example: Skeena Cdn Mixed-stock Marine Comm Fishery](https://github.com/SOLV-Code/Harvest-Strategy-Types/wiki/Worked-Example:-Skeena-Sockeye-Canadian-Marine-Commercial-Fishery)
+* [Worked Example: "Bump" in Spawner Target for Ice Hockey Stick HCR](https://github.com/SOLV-Code/Harvest-Strategy-Types/wiki/Worked-Example:-Weird-Bump-in-Ice-Hockey-Stick)
