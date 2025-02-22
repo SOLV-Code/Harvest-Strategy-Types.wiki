@@ -1,5 +1,8 @@
 ## Background
 
+HCR with a strict 'ice hockey stick' shape, which has a linear increase in target ER between a lower and upper reference point, create a "bump" in target spawner abundance over that range. The bump is more pronounced if (1) the reference points are closer together, and (2) the ER cap is higher. 
+
+
 
 
 ## Illustration
