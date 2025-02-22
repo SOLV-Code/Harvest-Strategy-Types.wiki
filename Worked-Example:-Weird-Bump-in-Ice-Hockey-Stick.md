@@ -23,12 +23,13 @@ For example, the harvest rule could be specified as :
 
 A recent [Fraser Pink analysis](https://github.com/SOLV-Code/Harvest-Strategy-Types/wiki/Worked-Example:-Fraser-River-Odd%E2%80%90year-Pink-Salmon) explores this version of a HCR.
 
-For a given capacity assumption (Ricker *b*), the three benchmarks are a function of the productivity assumption (Ricker *a*), but they respond differently to changes in the productivity parameter, and the resulting shape of the HCR 
+For a given capacity assumption (Ricker *b*), the three benchmarks are a function of the productivity assumption (Ricker *a*), but they respond differently to changes in the productivity parameter, and therefore resulting changes in the shape of the HCR are complex.  
 
-
+The animation below shows that 
+- At low productivity, Smsy is low and Sgen is close to Smsy (Panel A) and Umsy is low (Panel B), resulting in a hockey stick rule that has a steep that isn't very high (Panel C), which corresponds to a small bump in target spawners between the lower and upper reference points (Panel D).
+- As we increase the productivity assumption, Smsy increases and Sgen decreases after a small initial incease (Panel A), Umsy increases (Panel B), resulting in a hockey stick HCR with a step that is less steep but to a higher level (Panel C), which corresponds to a bigger and bigger bump in target spawners between the lower and upper reference points (Panel D).
 
 The animation was created using [this script](https://github.com/SOLV-Code/Harvest-Strategy-Types/blob/main/Explorations/HockeyStickBump_vs_Ricker_a/Bump_script.R) to make individual high-res png files, then fed them into [ezgif.com GIF Maker](https://ezgif.com/maker).
-
 
 
 
