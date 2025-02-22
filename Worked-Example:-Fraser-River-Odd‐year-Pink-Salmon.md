@@ -76,7 +76,7 @@ From Table 1A of [DFO (2015)](https://waves-vagues.dfo-mpo.gc.ca/library-bibliot
 
 ## The "Bump"
 
-HCR with a strict 'ice hockey stick' shape, which has a linear increase in target ER between the lower and upper reference points, create a "bump" in target spawner abundance over that range. The bump is more pronounced if (1) the reference points are closer together, and (2) the ER cap is higher.  For stocks with lower productivity (smaller Ricker *a* parameter), the Sgen estimate increases and the Smsy estimates decreases, moving the two reference points closer together, and the Umsy estimate drops.  
+HCR with a strict 'ice hockey stick' shape, which has a linear increase in target ER between the lower and upper reference points, create a "bump" in target spawner abundance over that range. The bump is more pronounced if (1) the reference points are closer together, and (2) the ER cap is higher.  For stocks with lower productivity (smaller Ricker *a* parameter), the Sgen estimate increases and the Smsy estimates decreases, moving the two reference points closer together, and the Umsy estimate drops (See animation at the end of [this wiki page](https://github.com/SOLV-Code/Harvest-Strategy-Types/wiki/Worked-Example:-Weird-Bump-in-Ice-Hockey-Stick)).
 
 The plots below zoom in on the lower end of the run size range and compare the potential alternative rule from above to an extreme example with an increased lower reference point and increased ER cap.
 
