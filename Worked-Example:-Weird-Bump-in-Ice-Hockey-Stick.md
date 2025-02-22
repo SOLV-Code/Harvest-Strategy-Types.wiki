@@ -9,7 +9,7 @@
 
 ## Specific Example: Ice Hockey Stick Linked to Biological Benchmarks
 
-Three standard biological benchmarks can be used to specific a hockey stick HCR
+Three standard biological benchmarks can be used to specify a hockey stick HCR
 
 * Smsy: spawner abundance that maximizes long-term average yield (assuming stable productivity)
 * Umsy: sustainable exploitation rate (actually ER that maintains the stock at Smsy when the stock is at equilibrium)
