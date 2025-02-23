@@ -7,6 +7,7 @@ Harvest control rules with a strict 'ice hockey stick' shape, which have a linea
 ## Illustration
 
 To be inserted
+![HockeyBump](https://github.com/user-attachments/assets/6ba6cd15-9b5e-43d3-b65e-9a1e77527c58)
 
 
 ## Key Points
