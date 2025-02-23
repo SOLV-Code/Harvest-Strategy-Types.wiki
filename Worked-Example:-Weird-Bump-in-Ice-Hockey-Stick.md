@@ -1,6 +1,6 @@
 ## Background
 
-Harvest control rules with a strict 'ice hockey stick' shape, which has a linear increase in target ER between a lower and upper reference point, create a "bump" in target spawner abundance over that range (i.e., target spawner abundance *increases* as run size *decreases*. The bump is more pronounced if (1) the reference points are closer together, and (2) the ER cap is higher. 
+Harvest control rules with a strict 'ice hockey stick' shape, which have a linear increase in target ER between a lower and upper reference point, create a "bump" in target spawner abundance over that range (i.e., target spawner abundance *increases* as run size *decreases*. The bump is more pronounced if (1) the reference points are closer together, and (2) the ER cap is higher. 
 
 
 
