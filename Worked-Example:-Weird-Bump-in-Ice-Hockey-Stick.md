@@ -6,7 +6,19 @@ Harvest control rules with a strict 'ice hockey stick' shape, which have a linea
 
 ## Illustration
 
-To be inserted
+The figure below uses the 'Compare 2 HCR' tab in the app to compare:
+
+- HCR 1 with a lower reference point (RP) at 30,000, an upper RP at 50,000, and a 50% cap on ER, which results in a small bump in terms of target spawners.
+- HCR 2 with a lower reference point (RP) at 35,000, an upper RP at 50,000, and a 85% cap on ER, which results in a large bump in terms of target spawners.
+
+The figure overlays an in-season run size of 52,000 (median), with a lower bound (25th %ile) at 41,000, and an upper bound at 68,000 (75% %ile).
+
+* **ER version of the plot:** Both harvest rules look like a plausible option for simulation testing. They are also substantially different from each other at run sizes larger than about 45,000, so simulation results would likely show a clear contrast between the two HCR. Looking at the overlayed run size estimate, both HCR have a target ER that doesn't change between the median and upper, but much lower target ER at the low end of the estimate range. 
+
+
+
+
+
 ![HockeyBump](https://github.com/user-attachments/assets/6ba6cd15-9b5e-43d3-b65e-9a1e77527c58)
 
 
