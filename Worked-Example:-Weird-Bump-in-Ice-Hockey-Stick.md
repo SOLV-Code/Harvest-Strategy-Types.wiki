@@ -2,16 +2,19 @@
 
 HCR with a strict 'ice hockey stick' shape, which has a linear increase in target ER between a lower and upper reference point, create a "bump" in target spawner abundance over that range (i.e., target spawner abundance *increases* as run size *decreases*. The bump is more pronounced if (1) the reference points are closer together, and (2) the ER cap is higher. 
 
-Key points
-* *The bump may be intentional.* A hockey-stick harvest rule with a steep drop in ER below an upper reference point may perform well in forward simulations and may make theoretical sense: If a stock or aggregate drops to very low abundance, the fastest way out of the hole is to take drastic action and manage for a very high probability of fast rebuilding. This can improve performance over the simulation time horizon across a set of random trajectories. 
-* *The bump may not make much difference in simulation world.*: Two aspects of a simulation model can mask the effect of the slope between the lower and upper reference points: (1) productivity assumption: if most years in the simulation have run size well above the upper reference point, then only the chosen ER cap will have a substantial effect, (2) outcome uncertainty: if in-season estimation and fishery implementation are modelled with realistic levels of uncertainty, then simulated deviation from the target spawner abundance may exceed the size of the bump.
-* *The bump may be missed by the planning process.*: If the communication materials used in planning and implementation processes only show the ER version of the hockey-stick harvest control rule, then most participants in these processes are likely not aware of this quirk in the target escapement, *until it happens during a season and the process has to scramble to adapt the HCR on the fly*. 
-* The "field hockey stick" version of the harvest control rule avoids the bump by setting up 3 zones: (1) no or limited fishing zone, (2) fixed escapement zone, (3) ER cap zone. The [wiki page for the Fraser Sockeye HCR] has a detailed explanation.
+
 
 ## Illustration
 
 To be inserted
 
+
+## Key Points
+
+* *The bump may be intentional.* A hockey-stick harvest rule with a steep drop in ER below an upper reference point may perform well in forward simulations and may make theoretical sense: If a stock or aggregate drops to very low abundance, the fastest way out of the hole is to take drastic action and manage for a very high probability of fast rebuilding. This can improve performance over the simulation time horizon across a set of random trajectories. 
+* *The bump may not make much difference in simulation world.*: Two aspects of a simulation model can mask the effect of the slope between the lower and upper reference points: (1) productivity assumption: if most years in the simulation have run size well above the upper reference point, then only the chosen ER cap will have a substantial effect, (2) outcome uncertainty: if in-season estimation and fishery implementation are modelled with realistic levels of uncertainty, then simulated deviation from the target spawner abundance may exceed the size of the bump.
+* *The bump may be missed by the planning process.*: If the communication materials used in planning and implementation processes only show the ER version of the hockey-stick harvest control rule, then most participants in these processes are likely not aware of this quirk in the target escapement, *until it happens during a season and the process has to scramble to adapt the HCR on the fly*. 
+* The "field hockey stick" version of the harvest control rule avoids the bump by setting up 3 zones: (1) no or limited fishing zone, (2) fixed escapement zone, (3) ER cap zone. The [wiki page for the Fraser Sockeye HCR] has a detailed explanation.
 
 ## Specific Example: Ice Hockey Stick Linked to Biological Benchmarks
 
