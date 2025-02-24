@@ -1,7 +1,7 @@
 ##  General Definitions of Harvest Control Rules
 
 
-* Berger et al. (2012): ```Harvest control rules identify a pre‐agreed course of management action as a function of identified stock
+* [Berger et al. (2012)](http://dx.doi.org/10.13140/2.1.4767.0409): ```Harvest control rules identify a pre‐agreed course of management action as a function of identified stock
 status and other economic or environmental conditions, relative to agreed reference points. Thus, HCRs
 formulate a procedure for making harvest policy decisions, such as converting the outcomes from a stock
 assessment (or some other form of assessment of the stock; e.g. level or trend in CPUE, etc.) into
@@ -11,7 +11,7 @@ state. ```
 
 ## General Classification Attempts
 
-* Berger et al. (2012): In their Table 1, they identify 6 basic types of HCR: constant, threshold, step, sliding - simple linear, sliding - complex linear, and sliding - nonlinear
+* [Berger et al. (2012)](http://dx.doi.org/10.13140/2.1.4767.0409): In their Table 1, they identify 6 basic types of HCR: constant, threshold, step, sliding - simple linear, sliding - complex linear, and sliding - nonlinear. They also provide brief commentary on potential implementation challenges (e.g., ```"complex linear sliding HCR: contention from uncertainty in stock status when near transition points"```)
 
 
 
