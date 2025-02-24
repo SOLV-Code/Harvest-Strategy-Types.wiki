@@ -21,4 +21,4 @@ state. ```
 
 Berger et al. (2012) [Introduction to harvest control rules for WCPO tuna fisheries](http://dx.doi.org/10.13140/2.1.4767.0409). Proceedings from the Eighth Scientific Committee Meeting for the WCPFC
 
-Free et al. (2022) [Harvest control rules used in US federal fisheries management and implications for climate resilience]((https://onlinelibrary.wiley.com/doi/10.1111/faf.12724)). Fish and Fisheries. 2023;24:248–262.
+Free et al. (2022) [Harvest control rules used in US federal fisheries management and implications for climate resilience](https://onlinelibrary.wiley.com/doi/10.1111/faf.12724). Fish and Fisheries. 2023;24:248–262.
