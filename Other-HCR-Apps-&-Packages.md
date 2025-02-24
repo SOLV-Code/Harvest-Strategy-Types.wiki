@@ -1,5 +1,11 @@
 ## Salmon-specific Tools
 
+### Pacific Salmon SR Escapement Goal Analyses
+
+Citation: Hamazaki, T. 2025. [Shiny app for Pacific salmon escapement goal analyses](https://hamachan.shinyapps.io/Spawner_Recruit_Bayes/)
+
+This app focuses on Bayesian spawner-recruit model fits, but includes an option for forward simulation using the estimated population parameters. For the harvest control rule, users can specify an (1) escapement goal range, (2) whether managers aim for the bottom, middle, or top of the EG range, (3) minimum allowable catch to have a fishery, and (4) maximum capacity of the fishery.
+
 
 ## Other Species Tools
 
@@ -7,7 +13,7 @@
 
 ## Generic Tools
 
-### AMPLE Package
+### Amazing Management Procedures expLoration Engine (AMPLE)
 
 Suite of 3 apps for exploring a generic HCR (either constant catch or threshold catch) and testing forward projections under alternative productivity assumptions.
 
