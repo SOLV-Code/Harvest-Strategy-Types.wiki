@@ -14,9 +14,20 @@ This app focuses on Bayesian spawner-recruit model fits, but includes an option 
 
 *Citation*: Pacific Community (2023) [SPAMPLE](https://ofp-sam.shinyapps.io/spample/)
 
-App to explore simulation results for 12 alternative harvest control rules. HCR shapes are complex non-linear multipliers on either catch or effort, responding to changes in the ratio of current biomass over unfished biomass.
+App to explore simulation results for 12 alternative harvest control rules. Users can't change any settings, but can interactively explore the results. HCR shapes are complex non-linear multipliers on either catch or effort, responding to changes in the ratio of current biomass over unfished biomass.
 
 
+### New England Groundfish HCR
+
+*Citation*: 
+* Full report: Mazur, M., Cadrin, S., Jesse, J. & Kerr, L. 2021. [Evaluation of Alternative Harvest Control Rules for New England Groundfish.](https://s3.amazonaws.com/nefmc.org/1aii_Summary_HCR_Evaluation_Report.pdf)
+* App: Jerelle (2021) [New England Groundfish HCR App](https://jjesse.shinyapps.io/hcr_app/)
+
+App to explore simulation results for groundfish fisheries. Users can't change any settings, but can interactively explore the results. 4 types of HCR were tested: 
+(1) Ramped: fishing mortality increases with increasing stock size until it hits a cap
+(2) Stepped: fishing mortality switches from a lower fixed rate to a higher fixed rate at some stock size
+(3) Probabilistic: fishing mortality decreases with stock size, accounting for uncertain estimates
+(4) Ramped with constraint: like (1), but with a constraint on how much fishing mortality can change from one year to the next
 
 
 ## Generic Tools
