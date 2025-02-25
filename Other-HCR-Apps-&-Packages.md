@@ -9,6 +9,13 @@ This app focuses on Bayesian spawner-recruit model fits, but includes an option 
 
 ## Other Species Tools
 
+### MSE Game for East Pacific Ocean Bigeye Tuna
+
+*Citation*: Valero and Punt (2022)[MSE Game for East Pacific Ocean Bigeye Tuna](https://valeromaspez.shinyapps.io/tunamse_epo_eng/)
+
+App developed as an educational tool for teaching aspects of MSE. The app includes 4 types of harvest control rule: (1) constant catch, (2) constant exploitation rate, (3) threshold exploitation rate, where ER increases to a cap, and (4) empirical trend, where users specify a gradual change from the recent trend.
+
+
 
 ### South Pacific Albacore Tuna (SPAMPLE)
 
