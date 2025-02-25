@@ -57,7 +57,9 @@ App to explore simulation results for groundfish fisheries. Users can't change a
 * Paper: Huynh et al. (2023). [Reference Point Calculator (RPC): A Shiny app for exploration of limit reference points for fisheries management](https://doi.org/10.21105/joss.05418). Journal of Open Source Software, 8(86), 5418. 
 * App: Blue Matter Science (2021): [RPC Reference Point Calculator 0.4.2](https://shiny.bluematterscience.com/app/rpc)
 
-This app is a shiny front end for the [OpenMSE](https://openmse.com/) family of R packages, which also includes
+This app is a shiny front end for the [OpenMSE](https://openmse.com/) family of R packages, which also includes *SalmonMSY*([above](https://github.com/SOLV-Code/Harvest-Strategy-Types/wiki/Other-HCR-Apps-&-Packages#salmonmse-r-package)). Users can select one of the existing operating models (hake, herring, lobster rockfish, and many more) or generate and load a custom operating model. 
+
+Harvest control rule options are: (1) fixed fishing mortality, (2) fixed catch, (3) or a custom HCR specified with 2 points on a plot of fishing mortality vs. biomass, both expressed as ratios relative to biological reference points (e.g., F/Fmsy vs SSB/SSBmsy).
 
 
 ### Amazing Management Procedures expLoration Engine (AMPLE)
