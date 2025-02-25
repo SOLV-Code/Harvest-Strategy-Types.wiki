@@ -10,6 +10,14 @@ This app focuses on Bayesian spawner-recruit model fits, but includes an option 
 ## Other Species Tools
 
 
+### South Pacific Albacore Tuna (SPAMPLE)
+
+*Citation*: Pacific Community (2023) [SPAMPLE](https://ofp-sam.shinyapps.io/spample/)
+
+App to explore simulation results for 12 alternative harvest control rules. HCR shapes are complex non-linear multipliers on either catch or effort, responding to changes in the ratio of current biomass over unfished biomass.
+
+
+
 
 ## Generic Tools
 
