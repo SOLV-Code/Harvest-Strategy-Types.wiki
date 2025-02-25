@@ -7,11 +7,6 @@
 This app focuses on Bayesian spawner-recruit model fits, but includes an option for forward simulation using the estimated population parameters. For the harvest control rule, users can specify an (1) escapement goal range, (2) whether managers aim for the bottom, middle, or top of the EG range, (3) minimum allowable catch to have a fishery, and (4) maximum capacity of the fishery.
 
 
-### Reference Point Calculator
-
-*Citation*:
-* Paper: Huynh et al. (2023). [Reference Point Calculator (RPC): A Shiny app for exploration of limit reference points for fisheries management](https://doi.org/10.21105/joss.05418). Journal of Open Source Software, 8(86), 5418. 
-* App: Blue Matter Science (2021): [RPC Reference Point Calculator 0.4.2](https://shiny.bluematterscience.com/app/rpc)
 
 
 
@@ -53,6 +48,17 @@ App to explore simulation results for groundfish fisheries. Users can't change a
 
 
 ## Generic Tools
+
+
+
+### Reference Point Calculator
+
+*Citation*:
+* Paper: Huynh et al. (2023). [Reference Point Calculator (RPC): A Shiny app for exploration of limit reference points for fisheries management](https://doi.org/10.21105/joss.05418). Journal of Open Source Software, 8(86), 5418. 
+* App: Blue Matter Science (2021): [RPC Reference Point Calculator 0.4.2](https://shiny.bluematterscience.com/app/rpc)
+
+This app is a shiny front end for the [OpenMSE](https://openmse.com/) family of R packages, which also includes
+
 
 ### Amazing Management Procedures expLoration Engine (AMPLE)
 
